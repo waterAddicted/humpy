@@ -1,0 +1,698 @@
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.Development.json
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.json
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.staticwebassets.endpoints.json
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.exe
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.deps.json
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.runtimeconfig.json
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.pdb
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Core.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Identity.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Humanizer.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.ClientModel.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.CodeDom.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Memory.Data.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Json.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.AssemblyReference.cache
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfoInputs.cache
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfo.cs
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.CoreCompileInputs.cache
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cs
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cache
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\scopedcss\bundle\HumpyApp.styles.css
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssets.props
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.build.HumpyApp.props
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HumpyApp.props
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HumpyApp.props
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.pack.json
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.Up2Date
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.dll
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\refint\HumpyApp.dll
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.pdb
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.genruntimeconfig.cache
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\ref\HumpyApp.dll
+D:\humpy\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\humpy\HumpyApp\HumpyApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.Development.json
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.json
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.staticwebassets.endpoints.json
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.exe
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.deps.json
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.runtimeconfig.json
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.pdb
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Core.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Identity.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Humanizer.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.ClientModel.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.CodeDom.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Memory.Data.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Json.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\humpy_final\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.AssemblyReference.cache
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfoInputs.cache
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfo.cs
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.CoreCompileInputs.cache
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cs
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cache
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\scopedcss\bundle\HumpyApp.styles.css
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssets.props
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.build.HumpyApp.props
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HumpyApp.props
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HumpyApp.props
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.pack.json
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.Up2Date
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.dll
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\refint\HumpyApp.dll
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.pdb
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.genruntimeconfig.cache
+D:\humpy_final\HumpyApp\HumpyApp\obj\Debug\net8.0\ref\HumpyApp.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.Development.json
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.json
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.staticwebassets.endpoints.json
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.exe
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.deps.json
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.runtimeconfig.json
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.pdb
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Core.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Identity.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Humanizer.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.ClientModel.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.CodeDom.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Memory.Data.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Json.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.AssemblyReference.cache
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfoInputs.cache
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfo.cs
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.CoreCompileInputs.cache
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cs
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cache
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\scopedcss\bundle\HumpyApp.styles.css
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssets.props
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.build.HumpyApp.props
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HumpyApp.props
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HumpyApp.props
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.pack.json
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.Up2Date
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.dll
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\refint\HumpyApp.dll
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.pdb
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.genruntimeconfig.cache
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\ref\HumpyApp.dll
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\convert_to_wav.py
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\lyrics_av.py
+D:\HumpyApp\HumpyApp\bin\Debug\net8.0\wavcreate.py
+D:\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.Development.json
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\appsettings.json
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.staticwebassets.endpoints.json
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\convert_to_wav.py
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\lyrics_av.py
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\wavcreate.py
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.exe
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.deps.json
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.runtimeconfig.json
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\HumpyApp.pdb
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Core.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Azure.Identity.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Humanizer.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.ClientModel.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.CodeDom.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Memory.Data.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Text.Json.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.AssemblyReference.cache
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfoInputs.cache
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.AssemblyInfo.cs
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.CoreCompileInputs.cache
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cs
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.MvcApplicationPartsAssemblyInfo.cache
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\scopedcss\bundle\HumpyApp.styles.css
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssets.props
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.HumpyApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.build.HumpyApp.props
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HumpyApp.props
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HumpyApp.props
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.pack.json
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.csproj.Up2Date
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\refint\HumpyApp.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.pdb
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\HumpyApp.genruntimeconfig.cache
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\ref\HumpyApp.dll
+D:\stai cuae asa\HumpyApp\HumpyApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

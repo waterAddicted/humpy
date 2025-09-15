@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HumpyApp", "HumpyApp\HumpyApp.csproj", "{061B4DE5-6A21-46EA-B15D-CB0149EDD955}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HumpyApp.AppHost", "HumpyApp.AppHost\HumpyApp.AppHost.csproj", "{05B23B48-D50D-44BE-A367-2D2AE48CEECD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HumpyApp.ServiceDefaults", "HumpyApp.ServiceDefaults\HumpyApp.ServiceDefaults.csproj", "{5B5F2CD1-CBF5-47C4-8EBB-E24555BFFC9D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{061B4DE5-6A21-46EA-B15D-CB0149EDD955}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{061B4DE5-6A21-46EA-B15D-CB0149EDD955}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{061B4DE5-6A21-46EA-B15D-CB0149EDD955}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{061B4DE5-6A21-46EA-B15D-CB0149EDD955}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05B23B48-D50D-44BE-A367-2D2AE48CEECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05B23B48-D50D-44BE-A367-2D2AE48CEECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05B23B48-D50D-44BE-A367-2D2AE48CEECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05B23B48-D50D-44BE-A367-2D2AE48CEECD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B5F2CD1-CBF5-47C4-8EBB-E24555BFFC9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B5F2CD1-CBF5-47C4-8EBB-E24555BFFC9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B5F2CD1-CBF5-47C4-8EBB-E24555BFFC9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B5F2CD1-CBF5-47C4-8EBB-E24555BFFC9D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

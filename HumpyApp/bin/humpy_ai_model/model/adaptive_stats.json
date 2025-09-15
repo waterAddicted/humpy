@@ -1,0 +1,47 @@
+﻿{
+  "avg": {
+    "count": 6,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "adel": {
+    "count": 4,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "bmth": {
+    "count": 6,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "bmth11": {
+    "count": 4,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "bmth22": {
+    "count": 3,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "charlie": {
+    "count": 2,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "disturbed": {
+    "count": 5,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "ed": {
+    "count": 3,
+    "mean": 0.0,
+    "M2": 0.0
+  },
+  "ifanh": {
+    "count": 1,
+    "mean": 0.0,
+    "M2": 0.0
+  }
+}

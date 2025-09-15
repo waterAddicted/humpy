@@ -1,0 +1,12 @@
+D:\HumpyApp\HumpyApp.ServiceDefaults\bin\Debug\net8.0\HumpyApp.ServiceDefaults.deps.json
+D:\HumpyApp\HumpyApp.ServiceDefaults\bin\Debug\net8.0\HumpyApp.ServiceDefaults.dll
+D:\HumpyApp\HumpyApp.ServiceDefaults\bin\Debug\net8.0\HumpyApp.ServiceDefaults.pdb
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.csproj.AssemblyReference.cache
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.AssemblyInfoInputs.cache
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.AssemblyInfo.cs
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.dll
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\refint\HumpyApp.ServiceDefaults.dll
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\HumpyApp.ServiceDefaults.pdb
+D:\HumpyApp\HumpyApp.ServiceDefaults\obj\Debug\net8.0\ref\HumpyApp.ServiceDefaults.dll
