@@ -1,24 +1,24 @@
-# HumpyApp - Instrucțiuni de Pornire
+# HumpyApp – Startup Instructions
 
-## Pregătirea Bazei de Date
+## Database Preparation
 
-1. Deschide SQL Server Management Studio (SSMS)
-2. Rulează fișierul `database.sql` pentru a crea baza de date
+1. Open **SQL Server Management Studio (SSMS)**.
+2. Run the `database.sql` file to create the database.
 
 ## Backend (.NET)
 
-1. Navighează în folderul `HumpyApp`
-2. Rulează `dotnet run` pentru a porni serverul API
+1. Navigate to the `HumpyApp` folder.
+2. Run `dotnet run` to start the API server.
 
 ## Frontend (React)
 
-1. Navighează în folderul `humpy_frontend`
-2. Instalează dependențele: `npm install`
-3. Pornește aplicația: `npm start`
+1. Navigate to the `humpy_frontend` folder.
+2. Install dependencies: `npm install`
+3. Start the application: `npm start`
 
-## Python (Pentru AI Model)
+## Python (For the AI Model)
 
-- Necesită Python 3.10 (TensorFlow nu suportă Python 11)
-- Instalează pachetele din `requirements.txt`: `pip install -r requirements.txt`
-
-Aplicația va fi disponibilă la `http://localhost:3000` și API-ul la `http://localhost:5000`.
+- Requires **Python 3.10** (TensorFlow does not support Python 11).
+- Install packages from `requirements.txt`:
+  ```bash
+  pip install -r requirements.txt
